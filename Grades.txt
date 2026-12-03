@@ -2,3 +2,10 @@ Assignment 1: 3.35/3.5
 
 - Contact depth is not a controllable parameter. Its physics should be simulated in the SDT.
 - uniform sampling is sub-optimal. All the values are treated equally.
+
+
+Assignment 2: 1.9/3
+
+- Sop-when rules are unspecific
+- Incomplete or no model of kitchen
+- Fixed base does not support complete model of kitchen
