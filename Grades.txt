@@ -9,3 +9,8 @@ Assignment 2: 1.9/3
 - Sop-when rules are unspecific
 - Incomplete or no model of kitchen
 - Fixed base does not support complete model of kitchen
+
+Assignment 3: 2.8/3 
+
+- E5 proof is not satisfactory, not formal enough.
+- Warnings: SDT Vs Logic is only of practical matter. Logic can support subsymbolic computation.
